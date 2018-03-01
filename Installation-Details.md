@@ -6,7 +6,7 @@
 ### 2. Set the Shell Script
 Navigate into the directory called "quotes" and type the following command:
 
-> `chmod u+x mc.sh`
+> `chmod u+x deploy`
 
 ### 3. Run the Program
 By running the Shell Script "deploy", the program should take care of itself:
